@@ -92,7 +92,7 @@ export default function HomePage() {
               <div className="rounded-2xl border border-border bg-surface p-4 sm:rounded-none sm:border-0 sm:border-l sm:bg-transparent sm:p-0 sm:pl-8">
                 <dt className="sr-only">Products</dt>
                 <dd className="font-display text-3xl font-bold sm:text-5xl">
-                  <span className="text-gradient">{apps.length}</span>
+                  <span className="text-gradient">{apps.filter((app) => app.playStoreUrl).length}</span>
                 </dd>
                 <dd className="mt-1 text-sm font-medium">Live products</dd>
               </div>

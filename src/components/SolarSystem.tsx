@@ -12,14 +12,15 @@ const RINGS = [
 
 /**
  * Where each product sits, in display order: its ring and fixed angle (0° is
- * the top). Up to four fit without touching; the outer ring holds two,
- * opposite each other. `bob` staggers the floating so they move in rhythm.
+ * the top). Up to five fit without touching; the outer and middle rings hold
+ * two each, opposite or well apart. `bob` staggers the floating so they move in rhythm.
  */
 const PLACES = [
   { ring: 2, angle: 315, bob: 0 },
   { ring: 0, angle: 60, bob: 1.2 },
   { ring: 1, angle: 195, bob: 2.4 },
   { ring: 2, angle: 135, bob: 3.6 },
+  { ring: 1, angle: 15, bob: 4.8 },
 ];
 
 /**

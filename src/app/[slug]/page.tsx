@@ -109,7 +109,7 @@ export default async function AppPage({ params }: Props) {
                 <span className="text-gradient">{app.name}</span>
               </h1>
               <p className="mt-1 text-sm font-medium tracking-wide text-muted lg:mt-3">
-                {app.store.title} · on Google Play
+                {app.playStoreUrl ? `${app.store.title} · on Google Play` : "Coming soon to Google Play"}
               </p>
             </div>
           </div>
