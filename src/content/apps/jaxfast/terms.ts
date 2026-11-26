@@ -1,30 +1,30 @@
 import { p, ul, type LegalDocument } from "@/content/types";
 
 /**
- * JaxFit's Terms of Use, copied word for word from the app's
- * `assets/legal/terms_of_use.md` (D:\JaxFit\mobile-app). Keep the two in step
+ * JaxFast's Terms of Use, copied word for word from the app's
+ * `assets/legal/terms_of_use.md` (D:\JaxFast\mobile-app). Keep the two in step
  * and update the date together.
  */
 export const terms: LegalDocument = {
   title: "Terms of Use",
   effectiveDate: "12 November 2026",
   intro:
-    'These Terms of Use (the "Terms") are an agreement between you and Jaxen Labs ("we", "us", "our") about your use of the JaxFit mobile app (the "App", package identifier com.jaxenlabs.jaxfit). By downloading or using the App, you agree to these Terms. If you don\'t agree, please don\'t use the App.',
+    'These Terms of Use (the "Terms") are an agreement between you and Jaxen Labs ("we", "us", "our") about your use of the JaxFast mobile app (the "App", package identifier com.jaxenlabs.jaxfit). By downloading or using the App, you agree to these Terms. If you don\'t agree, please don\'t use the App.',
   sections: [
     {
       heading: "1. Medical disclaimer",
       blocks: [
-        p("**JaxFit is an educational habit tracker for general wellness and cellular longevity. It does not provide medical diagnoses or clinical advice. Consult a healthcare provider before fasting.**"),
+        p("**JaxFast is an educational habit tracker for general wellness and cellular longevity. It does not provide medical diagnoses or clinical advice. Consult a healthcare provider before fasting.**"),
       ],
     },
     {
       heading: "2. A wellness guide, not medical advice",
       blocks: [
         ul(
-          "JaxFit is a general wellness and learning tool. It isn't a medical device, and it isn't meant to diagnose, treat, cure or prevent any disease or condition.",
+          "JaxFast is a general wellness and learning tool. It isn't a medical device, and it isn't meant to diagnose, treat, cure or prevent any disease or condition.",
           "The information in the App, including the metabolic stage insights, is educational. It describes what research suggests and isn't a promise of any result. Everyone responds to fasting differently.",
           "Fasting is not suitable for everyone. You **should not fast without your doctor's approval** if you are pregnant, trying to conceive or breastfeeding; are underweight (a BMI below 18.5); have, or have had, an eating disorder; have type 1 diabetes; or take insulin or other medicine that lowers blood sugar. Please also talk to a healthcare provider before you start fasting if you have any other health condition or take regular medication.",
-          "JaxFit is built for fasts where you keep drinking water. If you feel dizzy, faint or unwell, stop your fast, eat and drink, and get medical help if you need it. The App is never a reason to ignore or put off advice from a medical professional.",
+          "JaxFast is built for fasts where you keep drinking water. If you feel dizzy, faint or unwell, stop your fast, eat and drink, and get medical help if you need it. The App is never a reason to ignore or put off advice from a medical professional.",
           "In an emergency, call your local emergency services.",
         ),
         p("**Your choices and your risk.** Changes to how and when you eat, including fasting, carry risks, which may include the risk of illness, bodily injury or, in rare cases, death. You decide whether, when and how long to fast, and you use the App and follow any information in it **at your own risk**. By using the App, you confirm that you understand these risks and accept them, to the extent the law allows."),

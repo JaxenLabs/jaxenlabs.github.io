@@ -12,13 +12,13 @@
  */
 import type { AppInfo } from "@/content/types";
 import { babyshop } from "./babyshop";
-import { jaxfit } from "./jaxfit";
+import { jaxfast } from "./jaxfast";
 import { jaxbudget } from "./jaxbudget";
 import { jaxscan } from "./jaxscan";
 import { smartummah } from "./smartummah";
 
 /** All products, in the order they appear on the site. Baby Shop is first on purpose. */
-export const apps: AppInfo[] = [babyshop, jaxbudget, jaxscan, smartummah, jaxfit];
+export const apps: AppInfo[] = [babyshop, jaxbudget, jaxscan, smartummah, jaxfast];
 
 /** Finds a product by its URL slug ("jaxscan"), or returns `undefined` if there is none. */
 export function getApp(slug: string): AppInfo | undefined {

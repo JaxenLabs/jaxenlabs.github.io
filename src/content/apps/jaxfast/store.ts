@@ -1,16 +1,16 @@
-// WRITTEN BY HAND until JaxFit is live on Google Play. Once it is, add
+// WRITTEN BY HAND until JaxFast is live on Google Play. Once it is, add
 // `playStoreUrl` in index.ts and run `npm run update:play`: that replaces this
 // file with the real listing, word for word.
 import { p, ul, type StoreListing } from "@/content/types";
 
-/** JaxFit's store text, taken from the app's own description (D:\JaxFit\mobile-app\app_description.md). */
+/** JaxFast's store text, taken from the app's own description (D:\JaxFast\mobile-app\app_description.md). */
 export const store: StoreListing = {
-  title: "JaxFit: Intermittent Fasting Tracker",
+  title: "JaxFast: Intermittent Fasting Tracker",
   shortDescription: "Calm, private intermittent fasting tracker with water, weight, BMI and steps.",
   developer: "Jaxen Labs",
   downloads: "0",
   intro: [
-    "JaxFit is an offline-first intermittent fasting and habit tracker. A fasting timer with a live metabolic stage dial, hydration, weight, BMI and step tracking, break-fast recipes and a Habit Garden that grows from healthy habits, all in one calm app.",
+    "JaxFast is an offline-first intermittent fasting and habit tracker. A fasting timer with a live metabolic stage dial, hydration, weight, BMI and step tracking, break-fast recipes and a Habit Garden that grows from healthy habits, all in one calm app.",
     "It's private by design, with no account and your data kept on your phone, and safe by design, with a health check before you start, no rewards for longer fasts and no guilt for ending early.",
   ],
   sections: [
