@@ -62,6 +62,21 @@ export const capabilities: { icon: IconName; title: string; text: string }[] = [
   },
 ];
 
+/**
+ * Our free browser tools, each on its own site. Linked from the home page so
+ * visitors and search engines can find them; the text says what each one does.
+ */
+export const webTools: { name: string; text: string; url: string }[] = [
+  { name: "Background Remover", text: "Remove a photo background or make it transparent, white or blue.", url: "https://bgremove-free.pages.dev/" },
+  { name: "Image Resizer in KB", text: "Resize photos and signatures to the pixels and KB a form asks for.", url: "https://image-resizer-kb.pages.dev/" },
+  { name: "Compress and Merge PDF", text: "Combine PDF files and make them small enough to upload.", url: "https://compressmergepdf.pages.dev/" },
+  { name: "Convert to PDF", text: "Turn JPG, PNG, HEIC, Word and Excel files into a PDF.", url: "https://topdf-online.pages.dev/" },
+  { name: "PDF Converter", text: "Convert a PDF to Word, Excel, JPG, PNG or text.", url: "https://pdf-converter-free.pages.dev/pdf-to-word/" },
+  { name: "Image to Text", text: "Copy the text from photos and screenshots, in Bangla too.", url: "https://imagetotext-ocr.pages.dev/" },
+  { name: "Prayer Times Today", text: "Namaz, Sehri and Iftar times for cities worldwide.", url: "https://smartummah.pages.dev/" },
+  { name: "BMI and Fasting Calculators", text: "Check your BMI, daily water and fasting schedule.", url: "https://jaxfast.pages.dev/bmi-calculator/" },
+];
+
 /** Tools we build with, shown in the scrolling strip. */
 export const techStack = [
   "Kotlin",
