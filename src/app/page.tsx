@@ -9,7 +9,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { SolarSystem } from "@/components/SolarSystem";
 import { TechMarquee } from "@/components/TechMarquee";
 import { apps, totalDownloads } from "@/content/apps";
-import { capabilities, process, techStack, values } from "@/content/company";
+import { capabilities, process, techStack, values, webTools } from "@/content/company";
 import { site } from "@/content/site";
 import { organizationJsonLd } from "@/lib/seo";
 
@@ -188,6 +188,29 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* Free web tools: plain links to our browser tools, each on its own site */}
+      <section id="web-tools" className="mx-auto max-w-6xl px-4 pt-14 sm:px-6 sm:pt-24">
+        <div data-reveal className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <Eyebrow>Free web tools</Eyebrow>
+            <h2 className="mt-2 font-display text-[1.75rem] leading-tight font-bold tracking-tight sm:mt-3 sm:text-5xl">Free tools in your browser.</h2>
+          </div>
+          <p className="max-w-sm text-sm text-muted sm:text-base">No account needed. Open a tool and start using it.</p>
+        </div>
+        <ul className={`mt-6 sm:mt-10 ${GROUPED_LIST} sm:grid-cols-2 sm:gap-4 lg:grid-cols-4`}>
+          {webTools.map((t, i) => (
+            <li key={t.url} data-reveal style={delay((i % 4) * 100)}>
+              <a href={t.url} className={`glow-card group h-full ${LIST_ROW} sm:p-6`}>
+                <div>
+                  <h3 className="font-display text-lg font-semibold transition-colors group-hover:text-accent">{t.name}</h3>
+                  <p className="mt-1 text-sm leading-relaxed text-muted sm:mt-2">{t.text}</p>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* Scrolling strip of every product's features */}
